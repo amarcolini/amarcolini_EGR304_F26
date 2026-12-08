@@ -14,12 +14,13 @@ were readily available on hand. The total cost of new parts was around $35.09.
 
 *Table 1: Bill of Materials*
 
-| **Part Name/Description** | **Qty** | **Unit Cost** | **Total Cost** | **Manufacture** | **Manufacturer #** | **Vendor Link** | **Datasheet Link** | **Schematic Reference Designators** |
+| **Part Name/Description** | **Qty** | **Unit Cost** | **Total Cost** | **Manufacturer** | **Manufacturer Part #** | **Vendor Link** | **Datasheet Link** | **Schematic Reference Designators** |
 | :------------------------ | :------ | :------------ | :------------- | :-------------- | :----------------- | :-------------- | :----------------- | :---------------------------------- |
-| Pressure Sensor, -50 to 300 mmHg, Vented Gauge | 2 | $8.18 | $16.36 | Amphenol Advanced Sensors (NovaSensor) | NPC-120T | https://www.digikey.com/en/products/detail/amphenol-advanced-sensors/NPC-120T/6044069 | https://f.hubspotusercontent40.net/hubfs/9035299/Documents/AAS-920-302G-NovaSensor-NPC-100-120-040318-web.pdf | U4 |
-| 16×2 Character LCD, Yellow/Green | 1 | $7.83 | $7.83 | Newhaven Display Intl | NHD-0216K1Z-FL-YBW | https://www.digikey.com/en/products/detail/newhaven-display-intl/NHD-0216K1Z-FL-YBW/1701171 | https://newhavendisplay.com/content/specs/NHD-0216K1Z-FL-YBW.pdf | U6 |
-| Air Pump and Vacuum DC Motor | 1 | $7.95 | $7.95 | Adafruit Industries LLC | 4699 | https://www.digikey.com/en/products/detail/adafruit-industries-llc/4699/13170954 | https://cdn-shop.adafruit.com/product-files/4699/ZR370-02PM_4.5V+eng.pdf | J4 |
-| 6 V Air Valve with 2-pin JST PH Connector | 1 | $2.95 | $2.95 | Adafruit Industries LLC | 4663 | https://www.digikey.com/en/products/detail/adafruit-industries-llc/4663/13170960 | https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5644/4663.pdf | J5 |
+| Pressure Sensor, -50 to 300 mmHg, Vented Gauge | 2 | $8.18 | $16.36 | Amphenol Advanced Sensors (NovaSensor) | NPC-120T | <https://www.digikey.com/en/products/detail/amphenol-advanced-sensors/NPC-120T/6044069> | <https://f.hubspotusercontent40.net/hubfs/9035299/Documents/AAS-920-302G-NovaSensor-NPC-100-120-040318-web.pdf> | U4 |
+| 16×2 Character LCD, Yellow/Green | 1 | $7.83 | $7.83 | Newhaven Display Intl | NHD-0216K1Z-FL-YBW | <https://www.digikey.com/en/products/detail/newhaven-display-intl/NHD-0216K1Z-FL-YBW/1701171> | <https://newhavendisplay.com/content/specs/NHD-0216K1Z-FL-YBW.pdf> | U6 |
+| Air Pump and Vacuum DC Motor | 1 | $7.95 | $7.95 | Adafruit Industries LLC | 4699 | <https://www.digikey.com/en/products/detail/adafruit-industries-llc/4699/13170954 | https://cdn-shop.adafruit.com/product-files/4699/ZR370-02PM_4.5V+eng.pdf> | J4 |
+| 6 V Air Valve with 2-pin JST PH Connector | 1 | $2.95 | $2.95 | Adafruit Industries LLC | 4663 | <https://www.digikey.com/en/products/detail/adafruit-industries-llc/4663/13170960> | <https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5644/4663.pdf> | J5 |
+| ABLEGRID 4FT Cable 9V 2A AC Adapter Power Supply | 1 | $0.00 | $0.00 | ABLEGRID | ANU-090200A | <https://www.amazon.com/ABLEGRID-Adapter-Charger-Letratag-Printer/dp/B07P18KQSS> | N/A | N/A |
 | Unpolarized Capacitor, 330 nF, 16 V | 1 | $0.00 | $0.00 | N/A | N/A | N/A | N/A | C1 |
 | Capacitor, 3.3 µF, 16 V | 1 | $0.00 | $0.00 | N/A | N/A | N/A | N/A | C9 |
 | Unpolarized Capacitor, 100 nF, 16 V | 9 | $0.00 | $0.00 | N/A | N/A | N/A | N/A | C2, C3, C4, C5, C6, C7, C8, C11, C13 |
@@ -40,7 +41,7 @@ were readily available on hand. The total cost of new parts was around $35.09.
 | Resistor, 1 MΩ, 1/8 W | 1 | $0.00 | $0.00 | N/A | N/A | N/A | N/A | R11 |
 | Resistor, 330 Ω, 1/8 W | 1 | $0.00 | $0.00 | N/A | N/A | N/A | N/A | R12 |
 | DPST Switch | 2 | $0.00 | $0.00 | N/A | N/A | N/A | N/A | SW1, SW2 |
-| PIC18F57Q43 Curiosity Nano | 1 | $0.00 | $0.00 | Microchip | PIC18F57Q43 Curiosity Nano | N/A | https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/UserGuides/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf | U1 |
-| 1 MHz Low-Power Quad Op-Amp | 1 | $0.00 | $0.00 | Microchip | MCP6004-I/P | N/A | https://ww1.microchip.com/downloads/en/DeviceDoc/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf | U5 |
-| 5 V Fixed Linear Regulator | 1 | $0.00 | $0.00 | STMicroelectronics | L7805 | N/A | https://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf | U2 |
-| 2-Channel DC Motor Driver | 1 | $0.00 | $0.00 | Fairchild Semiconductor | FAN8100N | N/A | https://rocelec.widen.net/view/pdf/1pizbjqffm/FAIRS23777-1.pdf?t.download=true&u=5oefqw | U3 |
+| PIC18F57Q43 Curiosity Nano | 1 | $0.00 | $0.00 | Microchip | PIC18F57Q43 Curiosity Nano | N/A | <https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/UserGuides/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf> | U1 |
+| 1 MHz Low-Power Quad Op-Amp | 1 | $0.00 | $0.00 | Microchip | MCP6004-I/P | N/A | <https://ww1.microchip.com/downloads/en/DeviceDoc/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf> | U5 |
+| 5 V Fixed Linear Regulator | 1 | $0.00 | $0.00 | STMicroelectronics | L7805 | N/A | <https://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf> | U2 |
+| 2-Channel DC Motor Driver | 1 | $0.00 | $0.00 | Fairchild Semiconductor | FAN8100N | N/A | <https://rocelec.widen.net/view/pdf/1pizbjqffm/FAIRS23777-1.pdf?t.download=true&u=5oefqw> | U3 |

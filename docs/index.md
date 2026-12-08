@@ -9,12 +9,12 @@ as part of<br>
 for<br>
 <font size= "5">Team 204</font><br>
 
-**Submission: October 30, 2026**
+**Submission: December 7, 2026**
 </center>
 
 ## Introduction
 
-This website documents my design process for creating my PCB as a part of my team, Heart Rate Monitor.
+This website documents my process for designing, assembling, and programming a PCB as a part of my team, Heart Rate Monitor.
 
 ### Project Summary
 
@@ -25,5 +25,5 @@ pressure sensor, and a display. You can find more information in the [team repor
 
 ### My Contribution
 
-My contribution to the team project is a PCB responsible for measuring blood pressure and displaying information on an LCD. The pages in the navigation
+My contribution to the team project is a device responsible for measuring blood pressure and displaying information on an LCD. The pages in the navigation
 above contain all the details regarding to my design process for that contribution.

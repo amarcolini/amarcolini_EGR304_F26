@@ -120,15 +120,29 @@ higher light conditions.
 
 | **Solution**                                                                                                                                                                                      | **Pros**                                                                                                                                    | **Cons**                                                                                            |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| ![](image_psu1.jpg)<br>Option 1.<br> Bel Power Solutions SMI18-9-V-P5 9V 2.0A (18W) AC/DC Wall Adapter<br>$23.11/each<br>[link to product](https://www.digikey.com/en/products/detail/bel-power-solutions/SMI18-9-V-P5/5417773) | \* Supplies up to 2,000 mA at 9V DC, which is more than enough <br>\* Standard 2.1mm x 5.5mm center-positive barrel plug connects directly to a PCB barrel jack<br>\* Complete UL/CE safety certifications and DigiKey datasheet | \* Costs $23.11 <br>\* Requires connection to a 120V AC wall outlet |
+| ![](image_psu1.png)<br>Option 1.<br>ABLEGRID 4FT Cable 9V 2A AC Adapter Power Supply<br>$5.54/each<br>[link to product](https://www.amazon.com/ABLEGRID-Adapter-Charger-Letratag-Printer/dp/B07P18KQSS) | \* Supplies up to 2,000 mA at 9V DC, which is more than enough <br>\*Certificated with CE, ROHS standard. <br>\*Low cost and already available on hand | \* Requires connection to a 120V AC wall outlet |
 | ![](image_psu2.jpg)<br>\* Option 2. <br>\* SparkFun TOL-15314 9V 650mA AC/DC Wall Adapter <br>\* $9.25/each <br>\* [Link to product](https://www.digikey.com/en/products/detail/sparkfun-electronics/15314/10244129) | \* Affordable ($9.25) with a standard 2.1mm x 5.5mm center-positive barrel plug <br>\* Lightweight and compact wall plug <br> \* Documented specifications on DigiKey and SparkFun | * Fails the Power Budget requirement <br>\* Insufficient current headroom for motor startup spikes |
 | ![](image_psu3.jpg)<br>\* Option 3. <br>\* MPD BH26AASF 6xAA Alkaline Battery Holder (9V Nominal) <br>\* $1.23/each (plus 6x AA cells) <br>\* [Link to product](https://www.digikey.com/en/products/detail/mpd-memory-protection-devices/BH26AASF/470766) | \* Very inexpensive hardware ($1.23) allowing untethered portable operation <br>\* Provides ~2,500 mAh capacity with 6 fresh 1.5V AA alkaline batteries <br> \* Includes datasheet and mechanical drawing on DigiKey | * Voltage sags below the 7.0V minimum dropout threshold of the L7805CV regulator as AA cells discharge under a ~1A pump/solenoid load <br>\* Requires batteries to be replaced frequently |
 
 *Table 8: 9V External Power Supply component selection*
 
-**Choice:** Option 1: Bel Power Solutions SMI18-9-V-P5 9V 2.0A (18W) AC/DC Wall Adapter
+**Choice:** Option 1: ABLEGRID 4FT Cable 9V 2A AC Adapter Power Supply
 
-**Rationale:** Option 1 provides enough power to have a safety margin.
+**Rationale:** Option 1 provides enough power to have a safety margin and is available on hand.
+
+# Summary Table of Major Components
+
+| Component | Description |
+| :--- | :--- |
+| Amphenol Advanced Sensors (NovaSensor) NPC-120T | Air pressure sensor used to measure blood pressure and blood pressure cuff inflation. |
+| Microchip MCP6004-I/P Quad Rail-to-Rail Op Amp (14-PDIP) | Quad op-amp used to amplify and filter pressure sensor signals |
+| Newhaven Display NHD-0216K1Z-FL-YBW 16x2 Character LCD | Character display used to display blood pressure, heart rate, and other diagnostic information |
+| Fairchild Semiconductor FAN8100N Dual H-Bridge | Dual H-Bridge used to control pump motor and solenoid valve |
+| Adafruit 4699 (ZR370-02PM) 4.5V-6V DC Diaphragm Air Pump | Air pump used to automatically inflate blood pressure cuff |
+| Adafruit 4663 (FA0520E) 6V 3-Port Solenoid Air Release Valve | Solenoid air valve used to automatically deflate blood pressure cuff |
+| STMicroelectronics L7805CV 5V 1.5A Fixed Linear Voltage Regulator | 5V regulator used to provide 5V to all other major components |
+| ABLEGRID 4FT Cable 9V 2A AC Adapter Power Supply | Supplies 9V to the Dual H-Bridge and 5V regulator |
+| PIC18F57Q43 Curiosity Nano | Microcontroller used to interface with all other major components; required component for the class |
 
 # Pin Assignments
 
@@ -136,18 +150,25 @@ These are all the pins assigned on my microcontroller for all of the above compo
 
 | Pin | Subsystem | MCC setting | Connects to |
 | :--- | :--- | :--- | :--- |
-| **RD1** | Buttons | Digital input | SW1 push button, 10k hardware pull-down (R13) with RC debounce (C6), active high |
-| **RD2** | Debug | Digital output, start low | D1 debug LED (Blue), 330Ω current-limiting resistor (R12), active high |
-| **RA0** | Pressure Sensor | Analog input (ADC) | `Amplified_Pressure` (Instrumentation Op-Amp U5C DC output) |
-| **RA1** | Pressure Sensor | Analog input (ADC) | `Pressure_Signal` (Band-pass filter Op-Amp U5D AC output) |
+| **RB1** | Buttons | Digital input | SW1 push button, 10k hardware pull-down (R13) with RC debounce (C6), active high |
+| **RC4** | Buttons | Digital input | SW2 push button, 10k hardware pull-down (R14) with RC debounce (C11), active high |
+| **RB2** | Debug | Digital output, start low | D1 debug LED (Blue), 330Ω current-limiting resistor (R12), active high |
+| **RC3** | Pressure Sensor | Analog input (ADC) | `Amplified_Pressure` (Instrumentation Op-Amp U5C DC output) |
+| **RC2** | Pressure Sensor | Analog input (ADC) | `Pressure_Signal` (Band-pass filter Op-Amp U5D AC output) |
 | **RB0** | Pump Control | Digital output, start low | `Pump_In` (FAN8100N U3 Pin 11 `FORWARDA`), active high |
 | **RB3** | Valve Control | Digital output, start low | `Valve_In` (FAN8100N U3 Pin 2 `FORWARDB`), active high |
-| **RD6** | LCD | Digital output, start low | LCD RS (Pin 4) |
-| **RD5** | LCD | Digital output, start low | LCD E (Pin 6) |
-| **RB5** | LCD | Digital output, start low | LCD DB4 (Pin 11) |
-| **RF7** | LCD | Digital output, start low | LCD DB5 (Pin 12) |
-| **RF6** | LCD | Digital output, start low | LCD DB6 (Pin 13) |
-| **RF5** | LCD | Digital output, start low | LCD DB7 (Pin 14) |
+| **RD6** | LCD | Digital output, start low | LCD VO (Pin 3) |
+| **RD5** | LCD | Digital output, start low | LCD RS (Pin 4) |
+| **RB5** | LCD | Digital output, start low | LCD E (Pin 6) |
+| **RF7** | LCD | Digital output, start low | LCD DB4 (Pin 11) |
+| **RF6** | LCD | Digital output, start low | LCD DB5 (Pin 12) |
+| **RF5** | LCD | Digital output, start low | LCD DB6 (Pin 13) |
+| **RF4** | LCD | Digital output, start low | LCD DB7 (Pin 14) |
 | **RA2** | External Comm | Analog input / Analog output | J2 External Board Connector (Pin 6) |
 | **RA5** | External Comm | Analog input / Analog output | J2 External Board Connector (Pin 7) |
+| **RC0** | External Comm | Digital input / Digital output | J2 External Board Connector (Pin 1) |
+| **RC1** | External Comm | Digital input / Digital output | J2 External Board Connector (Pin 2) |
+| **RE0** | External Comm | Digital input / Digital output | J2 External Board Connector (Pin 3) |
+| **RE1** | External Comm | Digital input / Digital output | J2 External Board Connector (Pin 4) |
+| **RF3** | External Comm | Digital input / Digital output | J2 External Board Connector (Pin 5) |
 | **GND** | Ground | | Board `Earth` net (Pins 15, 24, 33, 42, 52, and J2 Pin 8) |

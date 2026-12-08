@@ -11,6 +11,7 @@ for all the components to operate safely.
 ## Conclusions
 
 From the power budget, it was determined that the rated current draw of the two actuators is fairly low, leaving plenty of headroom with the selected power supply and voltage regulator. Running the actuators off the input 9V power line moves current off the linear voltage regulator and reduces heat dissipiation.
+The total maximum power draw is estimated to be around 78% of the total available current, leaving nearly 500mA of headroom.
 
 ## Resouces
 
