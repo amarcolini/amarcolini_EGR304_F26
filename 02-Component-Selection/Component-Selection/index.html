@@ -341,12 +341,32 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../07-Microcontroller-Code/software/" class="md-tabs__link">
+        <a href="../../07-Hardware-V2/hardwarev2/" class="md-tabs__link">
           
   
     
   
-  07 Microcontroller Code
+  07 Hardware V2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../08-Resources/resources/" class="md-tabs__link">
+          
+  
+    
+  
+  08 Resources
 
         </a>
       </li>
@@ -890,11 +910,57 @@
         
   
   
-    <a href="../../07-Microcontroller-Code/software/" class="md-nav__link">
+    <a href="../../07-Hardware-V2/hardwarev2/" class="md-nav__link">
       
   
   <span class="md-ellipsis">
-    07 Microcontroller Code
+    07 Hardware V2
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-Resources/resources/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    08 Resources
   </span>
   
 
@@ -1316,9 +1382,9 @@ higher light conditions.</p>
 </thead>
 <tbody>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../image_psu1.jpg" data-desc-position="bottom"><img alt="" src="../image_psu1.jpg"></a><br>Option 1.<br> Bel Power Solutions SMI18-9-V-P5 9V 2.0A (18W) AC/DC Wall Adapter<br>$23.11/each<br><a href="https://www.digikey.com/en/products/detail/bel-power-solutions/SMI18-9-V-P5/5417773">link to product</a></td>
-<td>* Supplies up to 2,000 mA at 9V DC, which is more than enough <br>* Standard 2.1mm x 5.5mm center-positive barrel plug connects directly to a PCB barrel jack<br>* Complete UL/CE safety certifications and DigiKey datasheet</td>
-<td>* Costs $23.11 <br>* Requires connection to a 120V AC wall outlet</td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../image_psu1.png" data-desc-position="bottom"><img alt="" src="../image_psu1.png"></a><br>Option 1.<br>ABLEGRID 4FT Cable 9V 2A AC Adapter Power Supply<br>$5.54/each<br><a href="https://www.amazon.com/ABLEGRID-Adapter-Charger-Letratag-Printer/dp/B07P18KQSS">link to product</a></td>
+<td>* Supplies up to 2,000 mA at 9V DC, which is more than enough <br>*Certificated with CE, ROHS standard. <br>*Low cost and already available on hand</td>
+<td>* Requires connection to a 120V AC wall outlet</td>
 </tr>
 <tr>
 <td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../image_psu2.jpg" data-desc-position="bottom"><img alt="" src="../image_psu2.jpg"></a><br>* Option 2. <br>* SparkFun TOL-15314 9V 650mA AC/DC Wall Adapter <br>* $9.25/each <br>* <a href="https://www.digikey.com/en/products/detail/sparkfun-electronics/15314/10244129">Link to product</a></td>
@@ -1333,8 +1399,55 @@ higher light conditions.</p>
 </tbody>
 </table>
 <p><em>Table 8: 9V External Power Supply component selection</em></p>
-<p><strong>Choice:</strong> Option 1: Bel Power Solutions SMI18-9-V-P5 9V 2.0A (18W) AC/DC Wall Adapter</p>
-<p><strong>Rationale:</strong> Option 1 provides enough power to have a safety margin.</p>
+<p><strong>Choice:</strong> Option 1: ABLEGRID 4FT Cable 9V 2A AC Adapter Power Supply</p>
+<p><strong>Rationale:</strong> Option 1 provides enough power to have a safety margin and is available on hand.</p>
+<h1 id="summary-table-of-major-components">Summary Table of Major Components</h1>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Component</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Amphenol Advanced Sensors (NovaSensor) NPC-120T</td>
+<td style="text-align: left;">Air pressure sensor used to measure blood pressure and blood pressure cuff inflation.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Microchip MCP6004-I/P Quad Rail-to-Rail Op Amp (14-PDIP)</td>
+<td style="text-align: left;">Quad op-amp used to amplify and filter pressure sensor signals</td>
+</tr>
+<tr>
+<td style="text-align: left;">Newhaven Display NHD-0216K1Z-FL-YBW 16x2 Character LCD</td>
+<td style="text-align: left;">Character display used to display blood pressure, heart rate, and other diagnostic information</td>
+</tr>
+<tr>
+<td style="text-align: left;">Fairchild Semiconductor FAN8100N Dual H-Bridge</td>
+<td style="text-align: left;">Dual H-Bridge used to control pump motor and solenoid valve</td>
+</tr>
+<tr>
+<td style="text-align: left;">Adafruit 4699 (ZR370-02PM) 4.5V-6V DC Diaphragm Air Pump</td>
+<td style="text-align: left;">Air pump used to automatically inflate blood pressure cuff</td>
+</tr>
+<tr>
+<td style="text-align: left;">Adafruit 4663 (FA0520E) 6V 3-Port Solenoid Air Release Valve</td>
+<td style="text-align: left;">Solenoid air valve used to automatically deflate blood pressure cuff</td>
+</tr>
+<tr>
+<td style="text-align: left;">STMicroelectronics L7805CV 5V 1.5A Fixed Linear Voltage Regulator</td>
+<td style="text-align: left;">5V regulator used to provide 5V to all other major components</td>
+</tr>
+<tr>
+<td style="text-align: left;">ABLEGRID 4FT Cable 9V 2A AC Adapter Power Supply</td>
+<td style="text-align: left;">Supplies 9V to the Dual H-Bridge and 5V regulator</td>
+</tr>
+<tr>
+<td style="text-align: left;">PIC18F57Q43 Curiosity Nano</td>
+<td style="text-align: left;">Microcontroller used to interface with all other major components; required component for the class</td>
+</tr>
+</tbody>
+</table>
 <h1 id="pin-assignments">Pin Assignments</h1>
 <p>These are all the pins assigned on my microcontroller for all of the above components as well as debugging and communication components.</p>
 <table>
@@ -1348,25 +1461,31 @@ higher light conditions.</p>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>RD1</strong></td>
+<td style="text-align: left;"><strong>RB1</strong></td>
 <td style="text-align: left;">Buttons</td>
 <td style="text-align: left;">Digital input</td>
 <td style="text-align: left;">SW1 push button, 10k hardware pull-down (R13) with RC debounce (C6), active high</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>RD2</strong></td>
+<td style="text-align: left;"><strong>RC4</strong></td>
+<td style="text-align: left;">Buttons</td>
+<td style="text-align: left;">Digital input</td>
+<td style="text-align: left;">SW2 push button, 10k hardware pull-down (R14) with RC debounce (C11), active high</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RB2</strong></td>
 <td style="text-align: left;">Debug</td>
 <td style="text-align: left;">Digital output, start low</td>
 <td style="text-align: left;">D1 debug LED (Blue), 330Ω current-limiting resistor (R12), active high</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>RA0</strong></td>
+<td style="text-align: left;"><strong>RC3</strong></td>
 <td style="text-align: left;">Pressure Sensor</td>
 <td style="text-align: left;">Analog input (ADC)</td>
 <td style="text-align: left;"><code>Amplified_Pressure</code> (Instrumentation Op-Amp U5C DC output)</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>RA1</strong></td>
+<td style="text-align: left;"><strong>RC2</strong></td>
 <td style="text-align: left;">Pressure Sensor</td>
 <td style="text-align: left;">Analog input (ADC)</td>
 <td style="text-align: left;"><code>Pressure_Signal</code> (Band-pass filter Op-Amp U5D AC output)</td>
@@ -1387,34 +1506,40 @@ higher light conditions.</p>
 <td style="text-align: left;"><strong>RD6</strong></td>
 <td style="text-align: left;">LCD</td>
 <td style="text-align: left;">Digital output, start low</td>
-<td style="text-align: left;">LCD RS (Pin 4)</td>
+<td style="text-align: left;">LCD VO (Pin 3)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>RD5</strong></td>
 <td style="text-align: left;">LCD</td>
 <td style="text-align: left;">Digital output, start low</td>
-<td style="text-align: left;">LCD E (Pin 6)</td>
+<td style="text-align: left;">LCD RS (Pin 4)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>RB5</strong></td>
 <td style="text-align: left;">LCD</td>
 <td style="text-align: left;">Digital output, start low</td>
-<td style="text-align: left;">LCD DB4 (Pin 11)</td>
+<td style="text-align: left;">LCD E (Pin 6)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>RF7</strong></td>
 <td style="text-align: left;">LCD</td>
 <td style="text-align: left;">Digital output, start low</td>
-<td style="text-align: left;">LCD DB5 (Pin 12)</td>
+<td style="text-align: left;">LCD DB4 (Pin 11)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>RF6</strong></td>
 <td style="text-align: left;">LCD</td>
 <td style="text-align: left;">Digital output, start low</td>
-<td style="text-align: left;">LCD DB6 (Pin 13)</td>
+<td style="text-align: left;">LCD DB5 (Pin 12)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>RF5</strong></td>
+<td style="text-align: left;">LCD</td>
+<td style="text-align: left;">Digital output, start low</td>
+<td style="text-align: left;">LCD DB6 (Pin 13)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RF4</strong></td>
 <td style="text-align: left;">LCD</td>
 <td style="text-align: left;">Digital output, start low</td>
 <td style="text-align: left;">LCD DB7 (Pin 14)</td>
@@ -1430,6 +1555,36 @@ higher light conditions.</p>
 <td style="text-align: left;">External Comm</td>
 <td style="text-align: left;">Analog input / Analog output</td>
 <td style="text-align: left;">J2 External Board Connector (Pin 7)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RC0</strong></td>
+<td style="text-align: left;">External Comm</td>
+<td style="text-align: left;">Digital input / Digital output</td>
+<td style="text-align: left;">J2 External Board Connector (Pin 1)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RC1</strong></td>
+<td style="text-align: left;">External Comm</td>
+<td style="text-align: left;">Digital input / Digital output</td>
+<td style="text-align: left;">J2 External Board Connector (Pin 2)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RE0</strong></td>
+<td style="text-align: left;">External Comm</td>
+<td style="text-align: left;">Digital input / Digital output</td>
+<td style="text-align: left;">J2 External Board Connector (Pin 3)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RE1</strong></td>
+<td style="text-align: left;">External Comm</td>
+<td style="text-align: left;">Digital input / Digital output</td>
+<td style="text-align: left;">J2 External Board Connector (Pin 4)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RF3</strong></td>
+<td style="text-align: left;">External Comm</td>
+<td style="text-align: left;">Digital input / Digital output</td>
+<td style="text-align: left;">J2 External Board Connector (Pin 5)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>GND</strong></td>
