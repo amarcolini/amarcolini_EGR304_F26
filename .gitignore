@@ -1,0 +1,16 @@
+# uv / Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# MkDocs build output & plugin caches
+site/
+.cache/
+
+# Local environment variables & OS files
+.env
+.DS_Store

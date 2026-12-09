@@ -1,0 +1,11 @@
+[project]
+name = "amarcolini-egr304-f26"
+version = "0.1.0"
+description = "Website documenting the process of making a custom blood pressure monitor"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mkdocs>=1.6.1",
+    "mkdocs-glightbox>=0.5.3",
+    "mkdocs-material>=9.7.7",
+]
